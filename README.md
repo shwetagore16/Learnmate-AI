@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 LearnAI Template
 
 A Next.js template for building educational AI applications! This template provides three powerful learning tools: Flashcard Maker, Quiz Generator, and Ask-Me Study Buddy.
@@ -106,3 +107,6 @@ ollama pull llama3.2:1b
 - **Teachers**: Generate quizzes and learning aids
 - **Self-learners**: Get AI tutoring on any topic
 - **Exam Prep**: Practice with generated questions and flashcards 
+=======
+# Learnmate-AI
+>>>>>>> 8ad5f95738d92ad4a22f4725d01dc84363c84c95
